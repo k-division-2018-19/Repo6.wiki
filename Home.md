@@ -25,7 +25,7 @@ Robot Builder's Cookbook
 
 ![](https://secure-ecsd.elsevier.com/covers/80/Tango2/large/9780750665568.jpg)
 
-article title:Build and Design Your Own Robots
+Article title:Build and Design Your Own Robots
 
 Authors: Owen Bishop
 
