@@ -13,14 +13,19 @@ Welcome to the Repo6 wiki!
 
 https://www.youtube.com/watch?v=2-VR4IcDhX0
 
+Meet the Semi-Automated Mason or SAM, a robot that is so good at building walls it could take over the construction industry. Created by New York-based company Construction Robotics, the brick-laying robot promises to both increase productivity while reducing overall labor costs.
+
 
 
 https://www.youtube.com/watch?v=6UKPsZZL2Yg
 
+This robotic crane is able to lay down bricks at speeds never before seen. Imagine being able to build a house in just two days. 
+
+
 3.Journals and books
 
 
-i.Robot Builder's Cookbook
+i. Robot Builder's Cookbook
 
 
 https://www.elsevier.com/books/robot-builders-cookbook/bishop/978-0-7506-6556-8
@@ -38,7 +43,7 @@ No. of pages: 384
 
 Owen Bishop introduces, through hands-on project work, the mechanics, electronics and programming involved in practical robot design-and-build. This is a book for first-time robot builders, advanced builders wanting to know more about programming robots and students in Further and Higher Education tackling microcontroller-based practical work. They will all find this book a unique and exciting source of projects, ideas and techniques, to be combined into a wide range of fascinating robots.
 
-ii.Castle
+ii. Castle
 
 ![](https://images.gr-assets.com/books/1295715078l/847018.jpg)
 
@@ -52,6 +57,7 @@ Published: September 28th 1977 by HMH Books for Young Readers (first published 1
 
 Castle is a Caldecott Honor book (1978).This book explains the creation and construction of Lord Kevin’s castle. it explains the tools, materials, and workers used and needed to build the castle. 
 
+
 Existing solutions:
 
 bricklaying robot
@@ -63,6 +69,26 @@ builder robot
 
 
 DIY
+
+instructables.com
+
+
+![](https://cdn.instructables.com/FCJ/U5L0/J2MATZ4O/FCJU5L0J2MATZ4O.LARGE.jpg?auto=webp&crop=3:2)
+
+
+
+![](https://cdn.instructables.com/FNF/UYWQ/J2MAU0GR/FNFUYWQJ2MAU0GR.LARGE.jpg?auto=webp)
+
+
+p { margin-bottom: 0.1in; direction: ltr; line-height: 120%; text-align: left; }a:link { }
+
+Make all the connection according to attached schematic.
+
+Upload the attached software to the Arduino board.
+
+Play and enjoy.:)
+
+
 
 youtube.com
 
