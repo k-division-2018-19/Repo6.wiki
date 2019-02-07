@@ -50,7 +50,5 @@ Author:David Macaulay
 Published: September 28th 1977 by HMH Books for Young Readers (first published 1977)
 
 
-Castle is a Caldecott Honor book (1978).This book explains the creation and construction of Lord Kevin’s castle. it explains the tools, materials, and workers used and needed to build the castle. 
-
-
+Castle is a Caldecott Honor book (1978).This book explains the creation and construction of Lord Kevin’s castle. It explains the tools, materials, and workers used and needed to build the castle. 
 
