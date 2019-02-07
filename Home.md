@@ -39,7 +39,9 @@ No. of pages: 384
 Owen Bishop introduces, through hands-on project work, the mechanics, electronics and programming involved in practical robot design-and-build. This is a book for first-time robot builders, advanced builders wanting to know more about programming robots and students in Further and Higher Education tackling microcontroller-based practical work. They will all find this book a unique and exciting source of projects, ideas and techniques, to be combined into a wide range of fascinating robots.
 
 ii.Castle
+
 ![](https://images.gr-assets.com/books/1295715078l/847018.jpg)
+
 
 Article Title:Castle
 
@@ -48,12 +50,31 @@ Author:David Macaulay
 Published: September 28th 1977 by HMH Books for Young Readers (first published 1977)
 
 
-Castle is a Caldecott Honor book (1978).This book explains the creation and construction of Lord Kevin’s castle. It explains the tools, materials, and workers used and needed to build the castle. 
+Castle is a Caldecott Honor book (1978).This book explains the creation and construction of Lord Kevin’s castle. it explains the tools, materials, and workers used and needed to build the castle. 
 
-iii.Construction Robots Book
+Existing solutions:
 
-    Author:Leslie Cousineau
+bricklaying robot
 
-    Published:1998
+builder robot
 
-   The impact of robotics shows measured improvements in quality, productivity, and safety in construction. This book presents Japan's achievements in the development and application of over 100 construction robots and five automated systems.
+
+
+
+
+DIY
+
+youtube.com
+
+https://www.youtube.com/user/PhoenixC...
+
+Construction Robotics is bringing automation and technology to the construction industry. One of their first, major success stories is SAM, a Semi-Automated Mason that is essentially a brick-laying robot. The innovators at Construction Robotics designed SAM using several innovative products from Phoenix Contact, including sensor actuated cables, WLAN antennas, Axioline I/O, and wireless devices.
+
+https://www.youtube.com/watch?v=2-VR4IcDhX0
+
+In this human-robot team, the robot is responsible for the more rote tasks: picking up bricks, applying mortar, and placing them in their designated location. A human handles the more nuanced activities, like setting up the worksite, laying bricks in tricky areas, such as corners, and handling aesthetic details, like cleaning up excess mortar.
+
+ https://www.youtube.com/redirect?q=ht...
+
+Robot bricklayer can build a whole house in two days.An Australian engineer has built a robot that can build houses in two hours, and could work every day to build houses for people.
+
