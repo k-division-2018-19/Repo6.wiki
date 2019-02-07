@@ -60,9 +60,9 @@ Castle is a Caldecott Honor book (1978).This book explains the creation and cons
 
 Existing solutions:
 
-bricklaying robot
+Bricklaying robot
 
-builder robot
+Builder robot
 
 
 
