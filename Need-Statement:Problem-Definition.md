@@ -2,10 +2,16 @@
 |          Questions such as                       |This question helps the designer to|
 |--------------------------------------------------|-----------------------------------|
 | How will castle building robot be helpful?       |                                   |
-| Will the robot be stable in all types of terrain?|   Establish client's objectives   |                                  
-| How should be the design of the robot?           |                                   |                                                                      
-| How will be the accuracy of the robot in building?|                                   |
+| Will the robot be stable in all types of terrain?|                                   |                                  
+| How should be the design of the robot?           | Establish client's objectives     |                                                                      
+|How will be the accuracy of the robot in building?|                                   |
 | What about the maintenance of the robot?         |                                   |
+| What should be the budget of the device?         |                                   |
+| How much should the deice weigh?                 |        Identify constraints       |
+|What should be the minimum distance for controlling the robot|                        | 
+|Do you want the machine to be fully automatic or manual?|                             |
+|Do you want the robot to sense the blocks required?|       Establish functions        |
+|Do you want the blocks to be laid continuously?|                                      |
 
 ### Information through basic survey and customer interaction and their requirements
 |Observation and from Lit.Survey|Requirements|
@@ -46,6 +52,33 @@
 
 5.Maintenance    
 
-## Problem Definition version 1.1
+### Problem Definition version 1.1
 
-Design a stable Castle building robot which is accurate and more efficient. It should be compact in size so that it can be easily used and maintained.                                                     
+Design a stable Castle building robot which is accurate and more efficient. It should be compact in size so that it can be easily used and maintained.                       
+
+### Identify constraints
+
+1. The budget of the device should not exceed Rs.4000.
+
+2.The weight of the device should not exceed 5 kilograms.
+
+3.The robot must be capable of working for around 5-6 hrs continuously.
+
+4.The minimum distance for controlling the machine is 10-12 meters. 
+
+### Problem Definition version 1.2
+
+Design a stable Castle building robot which is accurate and more efficient. It should be compact in size so that it can be easily used and maintained. The cost of the robot must not exceed Rs.4000 and the weight must be less than 5 kilograms. The robot should be able to work for 5-6 hrs continuously and the minimum distance for controlling the robot should be around 10-12 meters.
+  
+### Establish Functions
+
+1.The robot should be semi automatic so that it can be controlled as well as it can work on its own.
+
+2.The robot can have sensors which detect the blocks required for building.
+
+3.The machine can also can lay blocks continuously.
+
+### Problem Definition version 1.3
+
+Design a stable Castle building robot which is accurate and more efficient. It should be compact in size so that it can be easily used and maintained. The cost of the robot must not exceed Rs.4000 and the weight must be less than 5 kilograms. The robot should be able to work for 5-6 hrs continuously and the minimum distance for controlling the robot should be around 10-12 meters.The robot must be semi automatic so that it can be controlled whenever required and it should have sensors which detect the blocks and can be laid continuously.
+  
