@@ -2,8 +2,7 @@ Welcome to the Repo6 wiki!
 # GATHERING PERTINENT INFORMATION:
 ## Information sources:
 
-
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSW09f1lSnebeM2N2pp9tpAuKtPS8EaHuhx6xvRCAUQNOAnh4kF)
+( ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRO6wzV8o5jvaHI5tzsuBcXZBXTZnbheflGUVMnen8Zpc4W4wJ7))
 
 **1.Wikipedia**
 
