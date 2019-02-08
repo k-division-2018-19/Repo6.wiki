@@ -26,36 +26,36 @@
 ### Identify client's objectives
 |Sl.no|Objectives|
 |-----|----------|
-|1|Stability|
-|2|Maintenance|
-|3|Accuracy|
-|4|Efficiency|
-|5|Compact|
+|1|Accuracy of robot in constructing castle|
+|2|Material and size of blocks to be used by robot to build castle|
+|3|Maintenance and easiness of using the robot for building|
+|4|The robot must be able to work on all kinds of terrain|
+|5|Design of castle building robot|
 
 ### Prioritize the identified design objectives
-|Objectives|Stability|Maintenance|Accuracy|Efficiency|Compact|
+|Objectives|Accuracy|Type of blocks|Maintenance|Working on different terrains|Design|
 |----------|---------|-----------|--------|----------|-------|
-|Stability|****|1|1|1|1|
-|Maintenance|0|****|0|0|0|
-|Accuracy|0|1|****|1|1|
-|Efficiency|0|1|0|****|1|
-|Compact|0|1|0|0|****|          
+|Accuracy|****|1|1|1|1|
+|Type of blocks|0|****|1|0|1|
+|Maintenance|0|0|****|0|1|
+|Working on different terrains|0|1|1|****|1|
+|Design|0|0|0|0|****|          
 
 ### Ranking the objectives in order of decreasing value of importance    
 
-1.Stability
+1.Accuracy of robot in constructing castle
 
-2.Accuracy
+2.The robot must be able to work on all kinds of terrain
 
-3.Efficiency  
+3.Material and size of blocks to be used by robot to build castle
 
-4.Compact
+4.Maintenance and easiness of using the robot for building
 
-5.Maintenance    
+5.Design of castle building robot   
 
 ### Problem Definition version 1.1
 
-Design a stable Castle building robot which is accurate and more efficient. It should be compact in size so that it can be easily used and maintained.                       
+Design a castle building robot which is more accurate in building castle and it must work on all kinds of terrains and should be able to build castle using different kinds of blocks and it should be simple in design so that it can be easy to use and maintain.                
 
 ### Identify constraints
 
@@ -69,17 +69,18 @@ Design a stable Castle building robot which is accurate and more efficient. It s
 
 ### Problem Definition version 1.2
 
-Design a stable Castle building robot which is accurate and more efficient. It should be compact in size so that it can be easily used and maintained. The cost of the robot must not exceed Rs.4000 and the weight must be less than 5 kilograms. The robot should be able to work for 5-6 hrs continuously and the minimum distance for controlling the robot should be around 10-12 meters.
+Design a castle building robot which is more accurate in building castle and it must work on all kinds of terrains and should be able to build castle using different kinds of blocks and it should be simple in design so that it can be easy to use and maintain.The cost of the robot must not exceed Rs.4000 and the weight must be less than 5 kilograms. The robot should be able to work for 5-6 hrs continuously and the minimum distance for controlling the robot should be around 10-12 meters.
   
 ### Establish Functions
 
-1.The robot should be semi automatic so that it can be controlled as well as it can work on its own.
+1.The robot can be controlled using wireless connection.
 
 2.The robot can have sensors which detect the blocks required for building.
 
-3.The machine can also can lay blocks continuously.
+3.The machine can also can lay four blocks continuously.
+
+4.The robotic arms must be able to move and rotate.
 
 ### Problem Definition version 1.3
 
-Design a stable Castle building robot which is accurate and more efficient. It should be compact in size so that it can be easily used and maintained. The cost of the robot must not exceed Rs.4000 and the weight must be less than 5 kilograms. The robot should be able to work for 5-6 hrs continuously and the minimum distance for controlling the robot should be around 10-12 meters.The robot must be semi automatic so that it can be controlled whenever required and it should have sensors which detect the blocks and can be laid continuously.
-  
+Design a castle building robot which is more accurate in building castle and it must work on all kinds of terrains and should be able to build castle using different kinds of blocks and it should be simple in design so that it can be easy to use and maintain.The cost of the robot must not exceed Rs.4000 and the weight must be less than 5 kilograms. The robot should be able to work for 5-6 hrs continuously and the minimum distance for controlling the robot should be around 10-12 meters.The robot can be controlled using wireless connection and the robotic arms must have movement.The robot can lay around 4 blocks continuously at once.
