@@ -63,7 +63,7 @@ Design a castle building robot which uses pick and place mechanism and is more a
 
 2.The weight of the device should not exceed 5 kilograms.
 
-3.The robot must be capable of working for around 5-6 hrs if electric supply isn't there.
+3.The width of the box must be atleasst 5cm.
 
 4.The minimum distance for controlling the machine is around 15-20 meters. 
 
@@ -77,7 +77,7 @@ Design a castle building robot which is uses pick and place mechanism and is mor
 
 2.The robot can have sensors which detect the blocks required for building.
 
-3.The machine can lay four blocks continuously.
+3.The machine can lay one blocks continuously.
 
 4.The robotic arms must be able to move and rotate.
 
