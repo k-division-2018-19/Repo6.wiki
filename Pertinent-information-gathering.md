@@ -57,7 +57,13 @@ Published: September 28th 1977 by HMH Books for Young Readers (first published 1
 
 Castle is a Caldecott Honor book (1978).This book explains the creation and construction of Lord Kevin’s castle. it explains the tools, materials, and workers used and needed to build the castle. 
 
+**Existing solutions**
 
+1.Builder robot
+
+2.Tile laying robot
+
+3.Brick laying robot
 
 **DIY**
 
@@ -179,7 +185,13 @@ https://www.youtube.com/watch?v=R2HduEUyGKE
 It can set field tile twice as fast as a human, though it requires a human tender to mix mortar, grout, and cut and install anything that is not a full tile.It makes sense that this would be used on commercial projects with vast expanses of tile; its developers expect it to be used for residential work too.
 
 
-  
+**Observations helpful for the project**
+
+1.
+
+**Cost estimation for existing solution**
+
+SAM100 (Semi-Automated Mason) from Construction Robotics.It has successfully passed prototyping phase and it is nowcommercially available.This robot is by far the most complete masonry robot realized until now. It can lays bricks with precision and includes the binder in the process of laying as well. SAM100 is capable of laying 800–1.200 bricks a day. The robot performs in a straight line with a limited height capacity. SAM100 costs around $ 500.000
 
 
 
