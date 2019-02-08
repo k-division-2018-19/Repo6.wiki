@@ -184,14 +184,29 @@ https://www.youtube.com/watch?v=R2HduEUyGKE
 It can set field tile twice as fast as a human, though it requires a human tender to mix mortar, grout, and cut and install anything that is not a full tile.It makes sense that this would be used on commercial projects with vast expanses of tile; its developers expect it to be used for residential work too.
 
 
-**Observations helpful for the project**
-
-1.
 
 **Cost estimation for existing solution**
 
 SAM100 (Semi-Automated Mason) from Construction Robotics.It has successfully passed prototyping phase and it is nowcommercially available.This robot is by far the most complete masonry robot realized until now. It can lays bricks with precision and includes the binder in the process of laying as well. SAM100 is capable of laying 800–1.200 bricks a day. The robot performs in a straight line with a limited height capacity. SAM100 costs around $ 500.000
 
+
+**Reference**
+
+1.build-electronics-circuit.com
+
+2.mechatronics.com
+
+3.instructables.com
+
+4.engineersgarage.com
+
+5.forum.arduino.cc
+
+6.Adrirobot.com
+
+7.electronicsforu.com
+
+8.bestengineeringprojects.com
 
 
 
