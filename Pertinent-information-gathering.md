@@ -2,6 +2,7 @@ Welcome to the Repo6 wiki!
 # GATHERING PERTINENT INFORMATION:
 ## Information sources:
 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnn-YOhkbsCeaZW27l-nTNiaERLxfGYHEmZeXmgAVD8y4DEZbe)
 
 **1.Youtube**
 
@@ -192,7 +193,7 @@ It can set field tile twice as fast as a human, though it requires a human tende
 SAM100 (Semi-Automated Mason) from Construction Robotics.It has successfully passed prototyping phase and it is nowcommercially available.This robot is by far the most complete masonry robot realized until now. It can lays bricks with precision and includes the binder in the process of laying as well. SAM100 is capable of laying 800–1.200 bricks a day. The robot performs in a straight line with a limited height capacity. SAM100 costs around $ 500.000
 
 
-**Reference**
+**References**
 
 1.build-electronics-circuit.com
 
