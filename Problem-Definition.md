@@ -7,7 +7,7 @@
 |How will be the accuracy of the robot in building?|                                   |
 | What about the maintenance of the robot?         |                                   |
 | What should be the budget of the device?         |                                   |
-| How much should the deice weigh?                 |        Identify constraints       |
+| How much should the device weigh?                 |        Identify constraints       |
 |What should be the minimum distance for controlling the robot|                        | 
 |Do you want the machine to be fully automatic or manual?|                             |
 |Do you want the robot to sense the blocks required?|       Establish functions        |
