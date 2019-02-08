@@ -63,13 +63,13 @@ Design a castle building robot which uses pick and place mechanism and is more a
 
 2.The weight of the device should not exceed 5 kilograms.
 
-3.The robot must be capable of working for around 5-6 hrs continuously if electric supply isn't there.
+3.The robot must be capable of working for around 5-6 hrs if electric supply isn't there.
 
 4.The minimum distance for controlling the machine is around 15-20 meters. 
 
 ### Problem Definition version 1.2
 
-Design a castle building robot which is uses pick and place mechanism and is more accurate in building castle and it must work on all kinds of terrains and should be able to build castle using different kinds of blocks and it should be simple in design so that it can be easy to use and maintain.The cost of the robot must not exceed Rs.4000 and the weight must be less than 5 kilograms. The robot should be able to work for 5-6 hrs continuously if electric supply isn't there and the minimum distance for controlling the robot should be around 15-20 meters.
+Design a castle building robot which is uses pick and place mechanism and is more accurate in building castle and it must work on all kinds of terrains and should be able to build castle using different kinds of blocks and it should be simple in design so that it can be easy to use and maintain.The cost of the robot must not exceed Rs.4000 and the weight must be less than 5 kilograms. The robot should be able to work for 5-6 hours if electric supply isn't there and the minimum distance for controlling the robot should be around 15-20 meters.
   
 ### Establish Functions
 
@@ -85,4 +85,4 @@ Design a castle building robot which is uses pick and place mechanism and is mor
 
 ### Problem Definition version 1.3
 
-Design a castle building robot which is uses pick and place mechanism and is more accurate in building castle and it must work on all kinds of terrains and should be able to build castle using different kinds of blocks and it should be simple in design so that it can be easy to use and maintain.The cost of the robot must not exceed Rs.4000 and the weight must be less than 5 kilograms. The robot should be able to work for 5-6 hrs continuously if electric supply isn't there and the minimum distance for controlling the robot should be around 15-20 meters.The robot can be controlled using wireless connection and the robotic arms must have movement.The robot must be able to hold and place different shaped blocks and should be able to lay around 4 blocks continuously at once.
+Design a castle building robot which is uses pick and place mechanism and is more accurate in building castle and it must work on all kinds of terrains and should be able to build castle using different kinds of blocks and it should be simple in design so that it can be easy to use and maintain.The cost of the robot must not exceed Rs.4000 and the weight must be less than 5 kilograms. The robot should be able to work for 5-6 hrs if electric supply isn't there and the minimum distance for controlling the robot should be around 15-20 meters.The robot can be controlled using wireless connection and the robotic arms must have movement.The robot must be able to hold and place different shaped blocks and should be able to lay around 4 blocks continuously at once.
