@@ -65,11 +65,11 @@ Design a castle building robot which is more accurate in building castle and it 
 
 3.The robot must be capable of working for around 5-6 hrs continuously.
 
-4.The minimum distance for controlling the machine is 10-12 meters. 
+4.The minimum distance for controlling the machine is around 15-20 meters. 
 
 ### Problem Definition version 1.2
 
-Design a castle building robot which is more accurate in building castle and it must work on all kinds of terrains and should be able to build castle using different kinds of blocks and it should be simple in design so that it can be easy to use and maintain.The cost of the robot must not exceed Rs.4000 and the weight must be less than 5 kilograms. The robot should be able to work for 5-6 hrs continuously and the minimum distance for controlling the robot should be around 10-12 meters.
+Design a castle building robot which is more accurate in building castle and it must work on all kinds of terrains and should be able to build castle using different kinds of blocks and it should be simple in design so that it can be easy to use and maintain.The cost of the robot must not exceed Rs.4000 and the weight must be less than 5 kilograms. The robot should be able to work for 5-6 hrs continuously and the minimum distance for controlling the robot should be around 15-20 meters.
   
 ### Establish Functions
 
@@ -77,7 +77,7 @@ Design a castle building robot which is more accurate in building castle and it 
 
 2.The robot can have sensors which detect the blocks required for building.
 
-3.The machine can also can lay four blocks continuously.
+3.The machine can lay four blocks continuously.
 
 4.The robotic arms must be able to move and rotate.
 
