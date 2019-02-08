@@ -58,15 +58,6 @@ Published: September 28th 1977 by HMH Books for Young Readers (first published 1
 Castle is a Caldecott Honor book (1978).This book explains the creation and construction of Lord Kevin’s castle. it explains the tools, materials, and workers used and needed to build the castle. 
 
 
-**Existing solutions**:
-
-bricklaying robot
-
-builder robot
-
-
-
-
 
 **DIY**
 
@@ -158,6 +149,37 @@ Without the data supplied by the sense organs, the brain would be incapable of i
 |Locomotion Device|In the case of Human Beings the power for the movement of the arm, the palm and fingers is provided by muscles. For the robot the power for the movement (locomotion) is provided by the motors.|https://www.youtube.com/watch?v=NT4eh61zhMg|
 |Controller|Any machine, in order to perform properly, must be capable of responding to control signals|https://www.youtube.com/watch?v=OzJ9V3UMnh4|
 |Sensors|In other words the controller (the computer) of the robot cannot do any meaningful task, if the robot is not with a component analogous to the sense organs of the human body.|https://www.youtube.com/watch?v=MOLT8xyk3pA|
+
+**Existing solutions to the need statement**
+
+1.Brick laying robot
+
+
+![](https://www.ireviews.com/wp-content/uploads/2017/04/iReviews-Semi-Automated-Mason.jpg)
+
+https://www.youtube.com/watch?v=2-VR4IcDhX0
+
+SAM, short for Semi-Automated Mason, is a brick laying robot designed and engineered by Construction Robotics. SAM100 is the first commercially available bricklaying robot for onsite masonry construction.
+
+
+2.Builder robot
+
+![](https://cdn.instructables.com/F9V/JGNA/IJVS04AU/F9VJGNAIJVS04AU.LARGE.jpg)
+
+https://www.youtube.com/watch?v=6UKPsZZL2Yg
+
+This robotic crane is able to lay down bricks at speeds never before seen. Imagine being able to build a house in just two days. Robot Builder is a modular coding toy that can be assembled into. different structures using 978 toy blocks along with other parts like wheels, hears, and chains to make it come to life. Safe for both adult and children alike, all parts. and blocks are made out of eco-friendly material which is safe for used.
+
+3.Tile laying robot
+
+![](http://www.fcl.ethz.ch/research/research-to-application/mobile-robotic-tiling/_jcr_content/par/fullwidthimage/image.imageformat.fullwidth.528628662.jpg)
+
+https://www.youtube.com/watch?v=R2HduEUyGKE
+
+It can set field tile twice as fast as a human, though it requires a human tender to mix mortar, grout, and cut and install anything that is not a full tile.It makes sense that this would be used on commercial projects with vast expanses of tile; its developers expect it to be used for residential work too.
+
+
+  
 
 
 
