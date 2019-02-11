@@ -33,13 +33,13 @@
 |5|Mechanism and design of castle building robot|
 
 ### Prioritize the identified design objectives
-|Objectives|Accuracy|Type of blocks|Maintenance|Working on different terrains|Mechanism and design of robot|
-|----------|---------|-----------|--------|----------|-------|
-|Accuracy|****|1|1|1|1|
-|Type of blocks|0|****|1|0|0|
-|Maintenance|0|0|****|0|0|
-|Working on different terrains|0|1|1|****|0|
-|Mechanism and design of robot|0|1|1|1|****|          
+|Objectives|Accuracy|Type of blocks|Maintenance|Working on different terrains|Mechanism and design of robot|score|
+|----------|---------|-----------|--------|----------|-------|------|
+|Accuracy|****|1|1|1|1|4|
+|Type of blocks|0|****|1|0|0|1|
+|Maintenance|0|0|****|0|0|0|
+|Working on different terrains|0|1|1|****|0|2|
+|Mechanism and design of robot|0|1|1|1|****|3|          
 
 ### Ranking the objectives in order of decreasing value of importance    
 
