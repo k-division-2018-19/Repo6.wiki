@@ -55,7 +55,7 @@
 
 ### Problem Definition version 1.1
 
-Design a castle building robot which uses pick and place mechanism and is more accurate in building castle and it must work on all kinds of terrains and should be able to build castle using different kinds of blocks and it should be simple in design so that it can be easy to use and maintain.                
+Design a castle building robot which uses pick and place mechanism and is more accurate in building castle and it must work on all kinds of terrains with user interaction, should be able to build castle using different kinds of blocks and it should be simple in design so that it can be easy to use and maintain.                
 
 ### Identify constraints
 
