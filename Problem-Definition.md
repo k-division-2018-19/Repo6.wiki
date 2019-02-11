@@ -2,17 +2,17 @@
 
 |          Questions such as                       |This question helps the designer to|
 |--------------------------------------------------|-----------------------------------|
-| How will castle building robot be helpful?       |  Establish client's objectives (O)|
-| Will the robot be stable in all types of terrain?|            O                      |                                  
-| How should be the design of the robot?           |            O                      |                                                                      
-|How will be the accuracy of the robot in building?|            O                      |
-| What about the maintenance of the robot?         |            O                      |
-| What should be the budget of the device?         |    Identify constraints   (C)     |
-| How much should the device weigh?                 |          C                        |
-|What should be the minimum distance for controlling the robot|         C               | 
-|Do you want the machine to be fully automatic or manual?|   Establish functions   (F)  |
-|Do you want the robot to sense the blocks required?|             F                     |
-|Do you want the blocks to be laid continuously?|                 F                     |
+|1. How will castle building robot be helpful?       |  Establish client's objectives (O)|
+|2.Will the robot be stable in all types of terrain?|            O                      |                                  
+|3.How should be the design of the robot?           |            O                      |                                                                      
+|4.How will be the accuracy of the robot in building?|            O                      |
+|5.What about the maintenance of the robot?         |            O                      |
+|6.What should be the budget of the device?         |    Identify constraints   (C)     |
+|7.How much should the device weigh?                 |          C                        |
+|8.What should be the minimum distance for controlling the robot|         C               | 
+|9.Do you want the machine to be fully automatic or manual?|   Establish functions   (F)  |
+|10.Do you want the robot to sense the blocks required?|             F                     |
+|11.Do you want the blocks to be laid continuously?|                 F                     |
 
 ### Information through basic survey and customer interaction and their requirements
 |Observation and from Lit.Survey|Requirements|
