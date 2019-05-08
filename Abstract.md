@@ -1,0 +1,6 @@
+### Abstract
+
+A Castle building robot is one which follows pick and place mechanism. A pick and place robot is the one which is used to pick up an object and place it in the desired location. The basic function of a pick and place robot is done by its joints. Joints are analogous to human joints and are used to join the two consecutive rigid bodies in the robot. A simple pick and place robot consists of two rigid bodies on a moving base, connected together with rotary joint. The bottom or the base is attached with wheels which provide linear movement. Two rigid bodies are fixed to bottom to which the gripper is fixed which performs the action of picking the blocks from one place and placing the blocks to the desired place. 
+On a whole, the basic pick and place robot works as follows:
+The wheels underneath the base help to move the robot to the desired location. The rigid body supporting the base bends or straightens up to reach the position where the object is placed. The end gripper picks up the object with a strong grip and places it to the desired position.This robot is controlled through simple wireless communication. Bluetooth is connected to the robot for controlling the movement and actions of arm. Using mobile (MIT app inventor) all the actions of robot can be achieved.
+
